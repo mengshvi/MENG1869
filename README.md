@@ -1,11 +1,11 @@
 # MENG1869
-## Project Title :
+## Project Title 
 Coffee Shop Sales Analysis followed by "Analyzing 12 months of sales data to find peak hours and top-selling drinks."
 
-## Demo Link : 
+## Demo Link 
 coming soon
 
-## Business Understanding : 
+## Business Understanding  
   What it is: What real-world problem are you trying to solve? Who cares about the answer?    Example: "The shop owner noticed lower afternoon sales and wants to know which products to promote between 2 PM and 5 PM."
 
 ## Data Understanding :
